@@ -1,0 +1,10 @@
+metric,value
+total_timestamps_in_merged_results,38337.0
+complete_fusion_rows,38337.0
+incomplete_fusion_rows,0.0
+hybrid_anomaly_count,620.0
+hybrid_anomaly_percentage_of_complete_rows,1.617
+minimum_detectors_required,2.0
+rule_based_anomaly_count,8550.0
+isolation_anomaly_count,120.0
+autoencoder_anomaly_count,2313.0

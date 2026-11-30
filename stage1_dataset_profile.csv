@@ -1,0 +1,10 @@
+item,value
+rows_in_original_file,38337
+columns_in_original_file,6
+rows_with_valid_timestamps,38337
+start_timestamp,2012-01-28 12:00:00
+end_timestamp,2016-12-31 23:00:00
+unparseable_timestamps,0
+duplicate_timestamps,0
+median_sampling_interval,0 days 01:00:00
+weather_variables_found,"tempr, ap, ws, wd, rh"

@@ -1,0 +1,16 @@
+metric,value
+validation_threshold_percentile,99.0
+reconstruction_error_threshold,0.7755977213382721
+best_training_epoch,3.0
+train_mean_reconstruction_error,0.13168072700500488
+train_median_reconstruction_error,0.09509661048650742
+train_anomaly_count,40.0
+train_anomaly_percentage,0.1490590646543693
+validation_mean_reconstruction_error,0.22717884182929993
+validation_median_reconstruction_error,0.17683503031730652
+validation_anomaly_count,58.0
+validation_anomaly_percentage,1.0085202573465484
+test_mean_reconstruction_error,0.6110141277313232
+test_median_reconstruction_error,0.371854305267334
+test_anomaly_count,2215.0
+test_anomaly_percentage,38.515040862458704

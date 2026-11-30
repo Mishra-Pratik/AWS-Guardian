@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827"><title>AWS Guardian | Station intelligence</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/plotly.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark">AG</span><span><b>AWS Guardian</b><small>Station intelligence</small></span></a>
+      <div class="sidebar-label">MONITORING</div><nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-footer"><i class="status-dot"></i><span>Local station dataset</span></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow">AUTOMATIC WEATHER STATION</p><h1 id="pageTitle">Overview</h1><p class="subheading">AI/ML anomaly screening and sensor condition monitoring</p></div><div class="topbar-actions"><span class="connection-state" id="connectionState">Connecting…</span><button class="refresh-button" id="refreshButton" type="button">Refresh</button></div></header>
+      <div id="pageContent" aria-live="polite"><div class="panel loading">Loading station data…</div></div>
+      <footer class="page-footer">AWS Guardian · Source measurements are shown as recorded. Anomaly flags do not confirm sensor failure.</footer>
+    </main>
+  </div>
+  <script src="/script.js?v=23" defer></script>
+</body>
+</html>

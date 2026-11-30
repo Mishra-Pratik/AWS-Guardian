@@ -1,0 +1,10 @@
+item,value
+original_rows,38337
+rows_after_timestamp_and_duplicate_handling,38337
+rows_removed_due_to_missing_core_sensor_values,0
+final_rows,38337
+training_rows,26835
+validation_rows,5751
+test_rows,5751
+feature_columns,"tempr, ap, ws, rh, wd_sin, wd_cos, hour_sin, hour_cos, day_of_year_sin, day_of_year_cos"
+scaled_feature_columns,"tempr_scaled, ap_scaled, ws_scaled, rh_scaled, wd_sin_scaled, wd_cos_scaled, hour_sin_scaled, hour_cos_scaled, day_of_year_sin_scaled, day_of_year_cos_scaled"

@@ -1,0 +1,7 @@
+metric,value
+training_rows,26835.0
+validation_rows,5751.0
+test_rows,5751.0
+validation_percentile,99.0
+anomaly_score_threshold,0.6127476912841373
+test_anomalies,53.0

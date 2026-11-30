@@ -1,0 +1,17 @@
+metric,value
+row_count,38337
+duplicate_timestamp_rows,0
+invalid_timestamp_rows,0
+timestamp_gaps,10
+median_positive_sampling_interval,0 days 01:00:00
+invalid_timestamp_count,0
+duplicate_timestamp_count,0
+missing_or_non_numeric_tempr_count,0
+missing_or_non_numeric_ap_count,0
+missing_or_non_numeric_ws_count,0
+missing_or_non_numeric_wd_count,0
+missing_or_non_numeric_rh_count,0
+negative_wind_speed_count,0
+humidity_out_of_range_count,41
+wind_direction_out_of_range_count,0
+nonpositive_pressure_count,0

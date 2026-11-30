@@ -1,0 +1,12 @@
+quality_check,result
+original_rows,38337
+original_columns,6
+unparseable_timestamps,0
+completely_duplicated_rows,0
+repeated_timestamp_rows_additional_occurrences,0
+inferred_expected_interval,0 days 01:00:00
+detected_timestamp_gaps,10
+estimated_missing_intervals_from_gaps,4851
+rows_with_one_or_more_value_flags,0
+columns_with_missing_values,0
+total_missing_cells,0
