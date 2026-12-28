@@ -5,5 +5,4 @@ seaborn
 scikit-learn
 joblib
 statsmodels
-tensorflow
 Flask
